@@ -1,0 +1,11 @@
+{
+  "name": "ascensor",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ascensor 2026: local-first spatial presentation & workspace tool",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "serve": "./scripts/serve.sh"
+  }
+}
